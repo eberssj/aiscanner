@@ -1,0 +1,27 @@
+:root {
+  --color-background: #FFFFFF;
+  --color-text-primary: #000000;
+  --color-text-secondary: #898989;
+  --color-surface: #E4E4E4;
+  --gradient-blue: #5183BC;
+  --gradient-purple: #B727B4;
+  --font-primary: var(--font-plus-jakarta);
+  --font-size-body: 1rem;
+  --font-size-h1: 2.3rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h3: 1rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.1;
+  --line-height-normal: 1.4;
+  --line-height-relaxed: 1.6;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+}
